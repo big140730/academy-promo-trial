@@ -466,6 +466,8 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
 .pw-acc-copy{margin-top:9px;width:100%;min-height:42px;border:1px solid var(--ink3);background:var(--card);
   color:var(--ink);border-radius:10px;font-size:12.5px;font-weight:800;cursor:pointer}
 .pw-acc-copy.done{background:var(--green);border-color:var(--green);color:var(--on-green)}
+.pw-acc-copy[disabled]{opacity:.5;cursor:not-allowed}
+.pw-acc-row b.pw-acc-soon{font-size:13px;letter-spacing:-.1px;color:var(--blue)}
 .pw-paid{margin-top:9px;font-size:11.5px;line-height:1.55;color:var(--ink2);word-break:keep-all}
 .pw-paid a{color:var(--red);font-weight:800;border-bottom:1px solid rgba(178,58,43,.35)}
 .upsell{position:relative;margin-top:9px;border:1px solid rgba(169,130,42,.5);border-radius:12px;
@@ -656,8 +658,8 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
       <div class="lock" id="lockBanner" role="status" hidden>
         <strong>무료 체험 3회를 모두 사용했어요</strong>
         <p>정식판은 <b>횟수 제한 없이</b> 같은 화면에서 계속 만들 수 있습니다. 지금 만든 문안은 지워지지 않습니다.</p>
-        <p class="price-note">정식판 19,000원부터 · 학원 생성기(4호)까지 포함하면 29,000원입니다. 구성과 신청 방법은 아래 <b>정식판 안내</b>에 있습니다.</p>
-        <a class="mailcta" href="https://docs.google.com/forms/d/e/1FAIpQLSeQVkXWx0jjsrjY66Hm1I1Or1hfL3laJubPI6aYPvAdtsg3Aw/viewform" target="_blank" rel="noopener">구글 폼으로 신청서 작성 (2분) →</a>
+        <p class="price-note">정식판 19,000원부터 · 학원 생성기(4호)까지 포함하면 29,000원입니다. 구성과 구매 방법은 아래 <b>정식판 안내</b>에 있습니다.</p>
+        <a class="mailcta" href="https://kmong.com/gig/908551" target="_blank" rel="noopener">크몽에서 정식판 구매하기 (안전결제) →</a>
         <button type="button" class="pw-jump" id="pwJump">정식판 구성·가격 보기</button>
       </div>
       <p class="hint" id="orderNotice">정식판 구성과 가격은 아래 <b>정식판 안내</b>에 있습니다. 1호 19,000 · 2호 22,000 · 3호 25,000 · 4호 29,000원</p>
@@ -754,10 +756,11 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
           <div class="pw-prod-foot"><b>29,000원</b><a class="pw-gig" data-gig="908551" href="https://kmong.com/gig/908551" target="_blank" rel="noopener">크몽에서 구매</a></div>
         </li>
       </ul>
+      <p class="pw-prev"><a href="https://kmong.com/gig/923003" target="_blank" rel="noopener">5호 · 학원·도장 홍보 30초 릴스 제작 대행 (29,000원부터) — 크몽에서 주문 →</a></p>
 
       <div class="pw-bundle">
         <div class="pw-bhead">
-          <span class="pw-hot">묶음 세트</span>
+          <span class="pw-hot">묶음 세트 · 직접 계좌이체 오픈 후</span>
           <h4>묶음으로 받으면 41~44% 쌉니다</h4>
         </div>
         <div class="pw-bgrid">
@@ -774,32 +777,30 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
             <div class="pw-bprice"><s>105,000원</s><strong>59,000원</strong></div>
           </div>
         </div>
-        <p class="pw-bnote">낱개로 하나만 받으실 수도 있습니다. 묶음은 신청서의 상품란에서 고르시면 됩니다.</p>
-        <a class="pw-form" href="https://docs.google.com/forms/d/e/1FAIpQLSeQVkXWx0jjsrjY66Hm1I1Or1hfL3laJubPI6aYPvAdtsg3Aw/viewform" target="_blank" rel="noopener">구글 폼으로 신청서 작성 (2분 · 로그인 없음) →</a>
+        <p class="pw-bnote">낱개로 하나만 받으실 수도 있습니다. 묶음 세트는 사업자 직접 계좌이체 오픈 후 판매하며, 현재는 이메일 문의만 받습니다.</p>
+        <a class="pw-form" href="mailto:big7515@naver.com?subject=%5B%EB%8F%84%EC%9E%A5%ED%99%8D%EB%B3%B4%EC%97%B0%EA%B5%AC%EC%86%8C%5D%20%EB%AC%B6%EC%9D%8C%20%EC%84%B8%ED%8A%B8%20%EB%AC%B8%EC%9D%98">묶음 세트 이메일 문의 →</a>
       </div>
 
       <div class="pw-buy">
-        <h3>지금 신청하는 방법 (4단계)</h3>
+        <h3>구매 방법</h3>
         <ol>
-          <li><b>신청서 작성</b> — 구글 폼에서 상호·연락처·원하는 구성을 적습니다. <b>2분</b>이면 끝나고 로그인은 필요 없습니다.</li>
-          <li><b>계좌이체</b> — 아래 계좌로 <b>신청서와 같은 금액</b>을 보냅니다. <b>입금자명은 신청서의 상호명</b>과 같게 적어 주세요.</li>
-          <li><b>입금 알림</b> — ‘입금했습니다’ 한 줄만 보내 주시면 바로 확인합니다. 신청서에 적은 연락처로 답장드립니다.</li>
-          <li><b>5분 안에 발송</b> — 상호를 넣은 정식판 파일과 이용권 코드를 메일로 보내 드립니다. (09:00~22:00 기준, 그 외 시간은 다음 날 09시 전)</li>
+          <li><b>크몽에서 상품 고르기</b> — 위 상품 옆 <b>크몽에서 구매</b>를 누르면 크몽 결제창으로 이동합니다. <b>결제는 크몽 안전결제로만</b> 진행합니다.</li>
+          <li><b>크몽 안전결제</b> — 결제 대금은 구매 확정 전까지 크몽이 보관하며, 결제·영수증·리뷰·환불은 크몽 절차를 따릅니다.</li>
+          <li><b>학원명·지역 전달</b> — 주문 후 크몽 메시지로 학원명·지역을 알려 주시면 상호를 넣은 파일과 이용권 코드를 보내 드립니다.</li>
+          <li><b>5분 안에 발송</b> — 확인 후 5분 안에 크몽 메시지·메일로 보냅니다. (09:00~22:00 기준, 그 외 시간은 다음 날 09시 전)</li>
         </ol>
         <div class="pw-acc">
-          <div class="pw-acc-row"><span class="pw-acc-b">카카오뱅크</span><b id="pwAccNo">3333-03-9048385</b></div>
-          <div class="pw-acc-sub">예금주 <b>김민준</b> (도장홍보연구소)</div>
-          <button type="button" class="pw-acc-copy" id="pwAccCopy">계좌번호 복사</button>
+          <div class="pw-acc-row"><span class="pw-acc-b">사업자 직접 계좌이체</span><b class="pw-acc-soon">도메인 변경신고 완료 후 오픈 예정</b></div>
+          <div class="pw-acc-sub">현재는 <b>크몽 안전결제·이메일 문의</b>만 가능합니다. 김해시 통신판매업 변경신고(big140730.github.io 도메인 추가) 완료 후 계좌번호를 안내합니다.</div>
+          <button type="button" class="pw-acc-copy" id="pwAccCopy" disabled aria-disabled="true">계좌번호 복사 (오픈 후 사용)</button>
         </div>
-        <p class="pw-paid">입금 전 <b>신청서와 같은 금액인지</b> 한 번만 확인해 주세요. 계좌는 이 화면과 신청 회신에만 안내합니다. 입금하셨다면 <a id="pwPaidMail" href="mailto:big7515@naver.com?subject=%5B%EB%8F%84%EC%9E%A5%ED%99%8D%EB%B3%B4%EC%97%B0%EA%B5%AC%EC%86%8C%5D%20%EC%9E%85%EA%B8%88%20%EC%95%8C%EB%A6%BC&body=%C2%B7%20%EC%83%81%ED%98%B8%EB%AA%85%3A%0A%C2%B7%20%EC%9E%85%EA%B8%88%EC%9E%90%EB%AA%85%3A%0A%C2%B7%20%EC%9E%85%EA%B8%88%20%EA%B8%88%EC%95%A1%3A%0A%C2%B7%20%EC%9E%85%EA%B8%88%20%EC%8B%9C%EA%B0%84%3A%0A%0A%EC%9E%85%EA%B8%88%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4.%20%ED%99%95%EC%9D%B8%20%EB%B6%80%ED%83%81%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">‘입금했습니다’ 메일 보내기</a>를 눌러 주세요.</p>
         <div class="pw-cta">
-          <a class="pw-mail" href="https://docs.google.com/forms/d/e/1FAIpQLSeQVkXWx0jjsrjY66Hm1I1Or1hfL3laJubPI6aYPvAdtsg3Aw/viewform" target="_blank" rel="noopener">구글 폼으로 신청서 작성 (2분) →</a>
-          <button type="button" class="pw-copy" id="pwCopy">신청 문구 복사</button>
+          <a class="pw-mail" href="https://kmong.com/@%EB%8F%84%EC%9E%A5%ED%99%8D%EB%B3%B4%EC%97%B0%EA%B5%AC%EC%86%8C" target="_blank" rel="noopener">크몽에서 상품 보기 →</a>
+          <button type="button" class="pw-copy" id="pwCopy">문의 문구 복사</button>
         </div>
-        <p class="pw-alt">메일로 보내시려면 <a id="pwMail" href="mailto:big7515@naver.com?subject=%5B%EB%8F%84%EC%9E%A5%ED%99%8D%EB%B3%B4%EC%97%B0%EA%B5%AC%EC%86%8C%5D%20%EC%A0%95%EC%8B%9D%ED%8C%90%20%EC%8B%A0%EC%B2%AD%20%E2%80%94%204%ED%98%B8%20%ED%95%99%EC%9B%90%20%EC%83%9D%EC%84%B1%EA%B8%B0&body=%C2%B7%20%EC%83%81%ED%92%88%3A%204%ED%98%B8%20%ED%95%99%EC%9B%90%20%EA%B3%B5%EC%A7%80%C2%B7%ED%99%8D%EB%B3%B4%201%EB%B6%84%20%EC%83%9D%EC%84%B1%EA%B8%B0%20%2829%2C000%EC%9B%90%29%0A%C2%B7%20%ED%95%99%EC%9B%90%EB%AA%85%3A%0A%C2%B7%20%EC%97%85%EC%A2%85%3A%20%28%ED%83%9C%EA%B6%8C%EB%8F%84%20%2F%20%ED%95%A9%EA%B8%B0%EB%8F%84%C2%B7%EC%A4%84%EB%84%98%EA%B8%B0%20%2F%20%EB%B0%9C%EB%A0%88%20%2F%20%ED%94%BC%EC%95%84%EB%85%B8%C2%B7%EB%AF%B8%EC%88%A0%20%2F%20%EB%B3%B4%EC%8A%B5%20%2F%20%EC%BD%94%EB%94%A9%29%0A%C2%B7%20%EC%A7%80%EC%97%AD%3A%0A%C2%B7%20%EB%B0%9B%EC%9C%BC%EC%8B%A4%20%EB%A9%94%EC%9D%BC%3A%0A%C2%B7%20%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%0A%0A%EC%9C%84%20%EB%82%B4%EC%9A%A9%EC%9D%84%20big7515%40naver.com%20%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">메일 신청서 열기</a> · 문의 메일 <b>big7515@naver.com</b><br>메일 앱이 열리지 않으면 <b>신청 문구 복사</b>를 눌러 카카오톡·문자에 붙여 넣어 보내 주셔도 됩니다.</p>
-        <p class="pw-kmong">크몽 상품(1~4호)은 <b>판매 중</b>입니다. 상품 옆 <b>크몽에서 구매</b>를 누르면 결제·자동 발송·리뷰가 크몽에서 이뤄집니다. 묶음 세트는 위 신청서와 계좌이체로 받으시면 됩니다.</p>
+        <p class="pw-alt">메일로 문의하시려면 <a id="pwMail" href="mailto:big7515@naver.com?subject=%5B%EB%8F%84%EC%9E%A5%ED%99%8D%EB%B3%B4%EC%97%B0%EA%B5%AC%EC%86%8C%5D%20%EC%A0%95%EC%8B%9D%ED%8C%90%20%EB%AC%B8%EC%9D%98">메일 문의 열기</a> · 문의 메일 <b>big7515@naver.com</b><br>메일 앱이 열리지 않으면 <b>문의 문구 복사</b>를 눌러 카카오톡·문자에 붙여 넣어 보내 주셔도 됩니다.</p>
+        <p class="pw-kmong">낱개 상품(1~4호)은 <b>크몽 판매 중</b>입니다. 상품 옆 <b>크몽에서 구매</b>를 누르면 결제·자동 발송·리뷰가 크몽에서 이뤄집니다. <b>결제는 크몽 안전결제로만</b> 진행하며, 사업자 직접 계좌이체는 도메인 변경신고 완료 후 오픈 예정입니다.</p>
       </div>
-
       <p class="pw-small">
         <span>· 받으신 파일은 <b>본인 학원 운영에 쓰는 것까지</b> 가능하며 재판매·재배포는 안 됩니다.</span>
         <span>· 디지털 파일이라 받으신 뒤에는 청약철회가 제한됩니다. 파일이 열리지 않거나 내용이 다르면 다시 보내 드립니다.</span>
@@ -821,7 +822,7 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
   /* 크몽 승인 전에는 false. 승인되면 true 로 바꾸면 칩이 상품 링크로 바뀝니다. */
   var KMONG_LIVE = true;
   var GIG = { "907332": 1, "912988": 1, "908490": 1, "908551": 1 };
-  var ORDER = "[도장홍보연구소] 정식판 신청\n\n· 상품: 4호 학원 공지·홍보 1분 생성기 (29,000원)\n· 학원명:\n· 업종: (태권도 / 합기도 / 줄넘기 / 피아노·음악 / 미술 / 보습·영어)\n· 지역:\n· 받으실 메일:\n· 궁금한 점:\n\n보내실 곳: big7515@naver.com";
+  var ORDER = "[도장홍보연구소] 정식판 문의\n\n· 상품: 4호 학원 공지·홍보 1분 생성기 (29,000원)\n· 학원명:\n· 업종: (태권도 / 합기도 / 줄넘기 / 피아노·음악 / 미술 / 보습·영어)\n· 지역:\n· 받으실 메일:\n· 궁금한 점:\n\n※ 낱개 상품은 크몽에서 바로 구매하실 수 있습니다. 묶음 세트는 직접 계좌이체 오픈 후 판매합니다.\n보내실 곳: big7515@naver.com";
 
   function open() {
     pw.hidden = false;
@@ -978,6 +979,7 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
   <p><b>학원 공지·홍보 1분 생성기</b> · 2026년판 · 무료 체험판</p>
   <p>무료로 3회까지 만들어 볼 수 있습니다. 3회를 모두 쓰면 정식판이 필요합니다. 구성·가격은 <a href="#paywall" id="footPaywall">정식판 구성·가격 보기</a>에서, <a href="https://big140730.github.io/dojang-promo-trial/hub/">체험판·정식판 한눈에 보기</a>, 문의는 <a href="mailto:big7515@naver.com">big7515@naver.com</a> 으로 주세요.</p>
   <p style="margin-top:6px;opacity:.75">이 파일은 구매자 본인 학원 사용 한정입니다. 재판매·재배포는 금지됩니다. 문의는 위 메일로 주세요.</p>
+  <p style="margin-top:8px;opacity:.85">컴퍼니(jun) (브랜드: 도장홍보연구소) · 대표 김민준 · 사업자등록번호 106-40-74733 · 통신판매업 신고 제2026-김해장유-0162호<br>사업장 주소·전화: 요청 시 제공 · 결제는 크몽 안전결제 기준 · <a href="https://big140730.github.io/dojang-promo-trial/hub/terms.html">이용약관</a> · <a href="https://big140730.github.io/dojang-promo-trial/hub/privacy.html">개인정보처리방침</a></p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -2304,10 +2306,9 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
 </script>
 
 <script>
-/* PAY2 — 결과 복사 직후 업셀 + 계좌번호 복사 (다른 스크립트와 독립적으로 동작) */
+/* PAY2 — 결과 복사 직후 업셀 (계좌번호 복사 버튼은 도메인 변경신고 완료까지 비활성) */
 (function () {
   "use strict";
-  var ACC = "3333-03-9048385";
   var shownOnce = false;
   try { shownOnce = sessionStorage.getItem("dhUp") === "1"; } catch (e) {}
 
@@ -2369,7 +2370,7 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
       box.innerHTML =
         '<button type="button" class="x" aria-label="닫기">×</button>' +
         '<b class="t">이 문안, 다음 소식도 바로 만들 수 있어요</b>' +
-        '<span class="d">정식판은 이 화면 그대로 <b>횟수 제한 없이</b> · 19,000원부터 · 입금 확인 후 5분 납품</span>' +
+        '<span class="d">정식판은 이 화면 그대로 <b>횟수 제한 없이</b> · 19,000원부터 · 크몽 안전결제 · 확인 후 5분 납품</span>' +
         '<button type="button" class="go">정식판·신청 방법 보기 →</button>';
       foot.parentNode.insertBefore(box, foot.nextSibling);
       box.querySelector(".x").addEventListener("click", function () { box.remove(); });
@@ -2379,10 +2380,7 @@ input.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(178,58,43,.13)}
     }, 260);
   });
 
-  var accBtn = document.getElementById("pwAccCopy");
-  if (accBtn) {
-    accBtn.addEventListener("click", function () { copy(ACC, accBtn, "복사했어요 ✓"); });
-  }
+  /* 사업자 직접 계좌이체(도메인 변경신고 완료 후 오픈 예정): 복사 버튼은 disabled 상태라 동작을 연결하지 않습니다. */
 })();
 </script>
 </body>
